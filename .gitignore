@@ -1,0 +1,28 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 项目特定
+.workbuddy/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# 临时文件
+*.tmp
+*.temp
+
+# 文档提取文件
+docx_content.txt
+extract_docx.py
