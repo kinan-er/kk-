@@ -55,6 +55,42 @@ project/
    ```
    然后在浏览器访问 `http://localhost:8000`
 
+## GitHub Pages 部署
+
+### 方法一：手动部署到GitHub
+1. 访问 https://github.com 并登录
+2. 点击右上角"+" → "New repository"
+3. 设置仓库名（如：`hxbs-tech-website`）
+4. 选择Public（公开仓库）
+5. 不要添加README.md（因为已有）
+6. 点击Create repository创建
+
+在本地终端执行：
+```bash
+# 添加远程仓库
+git remote add origin https://github.com/你的用户名/hxbs-tech-website.git
+
+# 推送代码
+git push -u origin master
+```
+
+7. 进入GitHub仓库设置：
+   - 进入Settings → Pages
+   - Source选择"Deploy from a branch"
+   - Branch选择"master"或"main"（根据你的分支名）
+   - Folder选择"/ (root)"
+   - 点击Save
+
+等待几分钟，获得公开网址：`https://你的用户名.github.io/hxbs-tech-website/`
+
+### 方法二：使用部署脚本
+运行项目中的 `deploy_to_github.ps1` 脚本，按照提示操作。
+
+## 网站访问地址
+部署成功后，网站将可通过以下地址访问：
+- GitHub Pages：`https://你的用户名.github.io/仓库名/`
+- 可绑定自定义域名：`www.hxbs-tech.com`
+
 ## 内容来源
 网站所有文案内容来自文档：`C:/Users/intel/Documents/华讯简介.docx`
 

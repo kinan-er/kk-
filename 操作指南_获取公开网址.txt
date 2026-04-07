@@ -1,0 +1,77 @@
+# 华讯博视公司网站 - 获取公开网址操作指南
+
+恭喜！您的网站已准备好部署为公开网址。请按以下步骤操作：
+
+## 🚀 快速开始（推荐）
+
+### 第一步：准备GitHub账号
+1. 访问 https://github.com
+2. 注册账号或登录（建议使用公司邮箱）
+
+### 第二步：运行一键部署脚本
+1. 右键点击 `deploy_to_github.ps1` 文件
+2. 选择"使用PowerShell运行"
+3. 按照脚本提示操作
+
+### 第三步：启用GitHub Pages
+1. 访问：`https://github.com/你的用户名/hxbs-tech-website/settings/pages`
+2. 按以下设置：
+   - Source: Deploy from a branch
+   - Branch: master
+   - Folder: / (root)
+3. 点击Save
+
+### 第四步：获取公开网址
+等待1-3分钟，访问：
+```
+https://你的用户名.github.io/hxbs-tech-website/
+```
+
+## 📁 项目文件清单
+您的网站包含以下文件：
+- ✅ `index.html` - 主页面
+- ✅ `css/style.css` - 样式表
+- ✅ `js/script.js` - 交互脚本
+- ✅ `logo.png` - 公司Logo（已添加）
+- ✅ `README.md` - 项目说明
+- ✅ `DEPLOY_GUIDE.md` - 详细部署指南
+- ✅ `deploy_to_github.ps1` - 一键部署脚本
+
+## 🔧 技术支持
+如需帮助，请检查：
+1. 确保GitHub仓库设置为Public
+2. 确保所有文件已上传
+3. 确保GitHub Pages已启用
+4. 等待足够时间（部署需要1-3分钟）
+
+## 📱 测试网站
+部署前可在本地测试：
+1. 双击 `index.html` 文件
+2. 或使用Python服务器：
+   ```bash
+   python -m http.server 8000
+   ```
+   然后访问 `http://localhost:8000`
+
+## 🔄 后续更新
+如需更新网站内容：
+1. 修改本地文件
+2. 运行：
+   ```bash
+   git add .
+   git commit -m "更新说明"
+   git push
+   ```
+3. GitHub会自动重新部署
+
+## 📞 联系方式
+如有技术问题，请参考：
+- GitHub官方文档：https://docs.github.com/zh/pages
+- 或联系技术支持
+
+---
+
+**🎉 现在就开始部署，让全球看到华讯博视的专业形象！**
+
+部署时间：2026年4月2日
+项目版本：v1.0.0
