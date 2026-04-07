@@ -1,25 +1,31 @@
 /* 
  * 湖南华讯博视科技公司网站样式
- * 冷色调高科技风格
+ * 浅色系温馨风格
  */
 
-/* 基础变量 - 冷色调配色方案 */
+/* 基础变量 - 浅色系配色方案 */
 :root {
-    /* 主色调 - 蓝色系 */
-    --primary-color: #0a84ff; /* 科技蓝 */
-    --primary-dark: #005bb5; /* 深蓝 */
-    --primary-light: #4da1ff; /* 浅蓝 */
+    /* 主色调 - 浅蓝色系 */
+    --primary-color: #66ccff; /* 浅天蓝 */
+    --primary-dark: #3399ff; /* 稍深的浅蓝 */
+    --primary-light: #99ddff; /* 更浅的淡蓝 */
     
-    /* 辅助色 - 冷色调 */
-    --secondary-color: #00c6ff; /* 亮青蓝 */
-    --accent-color: #6c63ff; /* 紫蓝色 */
+    /* 辅助色 - 浅黄色系 */
+    --secondary-color: #ffcc66; /* 浅黄色 */
+    --accent-color: #ffcc99; /* 浅橙色/米黄 */
     
-    /* 中性色调 */
-    --dark-color: #121212; /* 深灰黑 */
-    --darker-color: #0a0a0a; /* 更深的黑 */
-    --light-color: #f8f9fa; /* 浅灰白 */
-    --gray-color: #2d2d2d; /* 中灰 */
-    --light-gray: #e0e0e0; /* 浅灰 */
+    /* 中性色调 - 月白色系 */
+    --moon-white: #fffafa; /* 月白色 - 略带暖意的纯白 */
+    --light-color: #ffffff; /* 纯白背景 */
+    --dark-color: #f5f5f5; /* 浅灰白背景 */
+    --darker-color: #e8e8e8; /* 稍深灰白 */
+    --gray-color: #f0f0f0; /* 浅灰 */
+    --light-gray: #e6e6e6; /* 更浅的灰 */
+    
+    /* 文字颜色 */
+    --text-dark: #333333; /* 深灰文字 */
+    --text-medium: #666666; /* 中灰文字 */
+    --text-light: #999999; /* 浅灰文字 */
     
     /* 字体 */
     --font-primary: 'Noto Sans SC', 'Roboto', sans-serif;
@@ -37,10 +43,10 @@
     --border-radius-md: 8px;
     --border-radius-lg: 12px;
     
-    /* 阴影 */
-    --shadow-sm: 0 2px 8px rgba(10, 132, 255, 0.1);
-    --shadow-md: 0 4px 16px rgba(10, 132, 255, 0.15);
-    --shadow-lg: 0 8px 32px rgba(10, 132, 255, 0.2);
+    /* 阴影 - 浅色调调整 */
+    --shadow-sm: 0 2px 8px rgba(102, 204, 255, 0.1);
+    --shadow-md: 0 4px 16px rgba(102, 204, 255, 0.15);
+    --shadow-lg: 0 8px 32px rgba(102, 204, 255, 0.2);
     
     /* 过渡效果 */
     --transition-fast: 0.2s ease;
@@ -61,8 +67,8 @@ html {
 
 body {
     font-family: var(--font-primary);
-    color: var(--light-color);
-    background-color: var(--dark-color);
+    color: var(--text-dark);
+    background-color: var(--light-color);
     line-height: 1.6;
     overflow-x: hidden;
 }
@@ -92,21 +98,21 @@ h1 {
 
 h2 {
     font-size: 2.5rem;
-    color: var(--light-color);
+    color: var(--text-dark);
 }
 
 h3 {
     font-size: 1.5rem;
-    color: var(--primary-light);
+    color: var(--primary-color);
 }
 
 p {
     margin-bottom: var(--spacing-sm);
-    color: #cccccc;
+    color: var(--text-medium);
 }
 
 a {
-    color: var(--primary-light);
+    color: var(--primary-color);
     text-decoration: none;
     transition: color var(--transition-fast);
 }
@@ -157,11 +163,11 @@ a:hover {
     top: 0;
     left: 0;
     right: 0;
-    background-color: rgba(18, 18, 18, 0.95);
+    background-color: rgba(255, 250, 250, 0.95); /* 月白色半透明 */
     backdrop-filter: blur(10px);
     z-index: 1000;
     padding: var(--spacing-sm) 0;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(102, 204, 255, 0.3); /* 浅蓝色边框 */
 }
 
 .navbar .container {
@@ -198,7 +204,7 @@ a:hover {
 }
 
 .nav-link {
-    color: #cccccc;
+    color: var(--text-medium);
     font-weight: 500;
     position: relative;
     padding: 8px 0;
@@ -206,7 +212,7 @@ a:hover {
 
 .nav-link.active,
 .nav-link:hover {
-    color: white;
+    color: var(--primary-color);
 }
 
 .nav-link.active::after {
@@ -224,7 +230,7 @@ a:hover {
     display: none;
     background: none;
     border: none;
-    color: white;
+    color: var(--primary-color);
     font-size: 1.5rem;
     cursor: pointer;
 }
@@ -233,7 +239,7 @@ a:hover {
 .hero {
     padding-top: 100px;
     padding-bottom: var(--spacing-xl);
-    background: linear-gradient(135deg, var(--darker-color), var(--gray-color));
+    background: linear-gradient(135deg, var(--moon-white), var(--light-color));
     position: relative;
     overflow: hidden;
 }
@@ -257,7 +263,7 @@ a:hover {
 
 .hero-subtitle {
     font-size: 1.1rem;
-    color: #aaaaaa;
+    color: var(--text-medium);
     margin-bottom: var(--spacing-lg);
     max-width: 600px;
 }
@@ -284,9 +290,9 @@ a:hover {
 }
 
 .grid-item {
-    background: linear-gradient(135deg, rgba(10, 132, 255, 0.1), rgba(108, 99, 255, 0.1));
+    background: linear-gradient(135deg, rgba(102, 204, 255, 0.2), rgba(255, 204, 102, 0.2));
     border-radius: var(--border-radius-md);
-    border: 1px solid rgba(10, 132, 255, 0.2);
+    border: 1px solid rgba(102, 204, 255, 0.3);
     animation: pulse 3s infinite alternate;
 }
 
@@ -313,11 +319,11 @@ a:hover {
 
 .section-dark {
     background-color: var(--gray-color);
-    color: white;
+    color: var(--text-dark);
 }
 
 .section-alt {
-    background: linear-gradient(135deg, rgba(10, 132, 255, 0.05), rgba(0, 198, 255, 0.05));
+    background: linear-gradient(135deg, rgba(102, 204, 255, 0.1), rgba(255, 204, 102, 0.1));
 }
 
 .section-header {
@@ -344,7 +350,7 @@ a:hover {
 }
 
 .section-subtitle {
-    color: #aaaaaa;
+    color: var(--text-medium);
     max-width: 600px;
     margin: 0 auto;
 }
@@ -367,14 +373,14 @@ a:hover {
 .image-placeholder {
     width: 100%;
     height: 300px;
-    background: linear-gradient(135deg, rgba(10, 132, 255, 0.1), rgba(108, 99, 255, 0.1));
+    background: linear-gradient(135deg, rgba(102, 204, 255, 0.15), rgba(255, 204, 102, 0.15));
     border-radius: var(--border-radius-lg);
     display: flex;
     align-items: center;
     justify-content: center;
     color: var(--primary-color);
     font-size: 6rem;
-    border: 2px solid rgba(10, 132, 255, 0.2);
+    border: 2px solid rgba(102, 204, 255, 0.3);
 }
 
 .stats {
@@ -398,7 +404,7 @@ a:hover {
 }
 
 .stat-label {
-    color: #aaaaaa;
+    color: var(--text-medium);
     font-size: 0.9rem;
 }
 
@@ -411,23 +417,24 @@ a:hover {
 }
 
 .tech-card {
-    background: rgba(255, 255, 255, 0.05);
+    background: rgba(255, 250, 250, 0.8); /* 月白色半透明 */
     border-radius: var(--border-radius-lg);
     padding: var(--spacing-lg);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(102, 204, 255, 0.3); /* 浅蓝色边框 */
     transition: all var(--transition-normal);
+    box-shadow: var(--shadow-sm);
 }
 
 .tech-card:hover {
     transform: translateY(-5px);
-    border-color: var(--primary-color);
+    border-color: var(--secondary-color); /* 浅黄色边框 */
     box-shadow: var(--shadow-lg);
 }
 
 .tech-icon {
     width: 60px;
     height: 60px;
-    background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
     border-radius: var(--border-radius-md);
     display: flex;
     align-items: center;
@@ -438,12 +445,12 @@ a:hover {
 }
 
 .tech-title {
-    color: white;
+    color: var(--text-dark);
     margin-bottom: var(--spacing-sm);
 }
 
 .tech-description {
-    color: #aaaaaa;
+    color: var(--text-medium);
     font-size: 0.95rem;
 }
 
@@ -456,10 +463,11 @@ a:hover {
 }
 
 .product-category {
-    background: rgba(255, 255, 255, 0.05);
+    background: rgba(255, 250, 250, 0.8); /* 月白色半透明 */
     border-radius: var(--border-radius-lg);
     padding: var(--spacing-md);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(102, 204, 255, 0.3); /* 浅蓝色边框 */
+    box-shadow: var(--shadow-sm);
 }
 
 .category-title {
@@ -475,15 +483,15 @@ a:hover {
 
 .product-list li {
     padding: 8px 0;
-    color: #cccccc;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    color: var(--text-medium);
+    border-bottom: 1px solid rgba(102, 204, 255, 0.1); /* 浅蓝色边框 */
     position: relative;
     padding-left: 20px;
 }
 
 .product-list li:before {
     content: '▸';
-    color: var(--primary-color);
+    color: var(--secondary-color); /* 浅黄色 */
     position: absolute;
     left: 0;
 }
@@ -520,7 +528,7 @@ a:hover {
 }
 
 .team-stat-label {
-    color: #aaaaaa;
+    color: var(--text-medium);
     font-size: 0.9rem;
     max-width: 200px;
 }
@@ -528,7 +536,7 @@ a:hover {
 .team-description {
     max-width: 800px;
     text-align: center;
-    color: #cccccc;
+    color: var(--text-medium);
 }
 
 /* 资质与合作 */
@@ -540,10 +548,11 @@ a:hover {
 }
 
 .qualifications-list {
-    background: rgba(255, 255, 255, 0.05);
+    background: rgba(255, 250, 250, 0.8); /* 月白色半透明 */
     border-radius: var(--border-radius-lg);
     padding: var(--spacing-lg);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(102, 204, 255, 0.3); /* 浅蓝色边框 */
+    box-shadow: var(--shadow-sm);
 }
 
 .qualifications-title {
@@ -557,15 +566,15 @@ a:hover {
 
 .certifications li, .partners li {
     padding: 10px 0;
-    color: #cccccc;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    color: var(--text-medium);
+    border-bottom: 1px solid rgba(102, 204, 255, 0.1); /* 浅蓝色边框 */
     display: flex;
     align-items: center;
     gap: 10px;
 }
 
 .certifications li i, .partners li i {
-    color: var(--primary-color);
+    color: var(--secondary-color); /* 浅黄色 */
 }
 
 .certifications li:last-child, .partners li:last-child {
@@ -579,26 +588,27 @@ a:hover {
 }
 
 .philosophy-quote {
-    background: rgba(255, 255, 255, 0.05);
+    background: rgba(255, 250, 250, 0.9); /* 月白色半透明 */
     border-radius: var(--border-radius-lg);
     padding: var(--spacing-xl);
-    border-left: 4px solid var(--primary-color);
+    border-left: 4px solid var(--secondary-color); /* 浅黄色 */
+    box-shadow: var(--shadow-sm);
 }
 
 .quote-text {
     font-size: 1.1rem;
-    color: #e0e0e0;
+    color: var(--text-dark);
     margin-bottom: var(--spacing-lg);
 }
 
 .quote-author {
     padding-top: var(--spacing-md);
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
-    color: #cccccc;
+    border-top: 1px solid rgba(102, 204, 255, 0.2); /* 浅蓝色边框 */
+    color: var(--text-medium);
 }
 
 .quote-author strong {
-    color: var(--primary-light);
+    color: var(--primary-color);
 }
 
 /* 联系我们 */
@@ -617,22 +627,24 @@ a:hover {
     display: flex;
     align-items: center;
     gap: var(--spacing-md);
-    background: rgba(255, 255, 255, 0.05);
+    background: rgba(255, 250, 250, 0.9); /* 月白色半透明 */
     border-radius: var(--border-radius-md);
     padding: var(--spacing-md);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(102, 204, 255, 0.3); /* 浅蓝色边框 */
     transition: all var(--transition-normal);
+    box-shadow: var(--shadow-sm);
 }
 
 .contact-item:hover {
-    border-color: var(--primary-color);
+    border-color: var(--secondary-color); /* 浅黄色 */
     transform: translateX(5px);
+    box-shadow: var(--shadow-md);
 }
 
 .contact-icon {
     width: 50px;
     height: 50px;
-    background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
     border-radius: var(--border-radius-md);
     display: flex;
     align-items: center;
@@ -647,13 +659,13 @@ a:hover {
 }
 
 .contact-title {
-    color: white;
+    color: var(--text-dark);
     margin-bottom: 4px;
     font-size: 1.1rem;
 }
 
 .contact-text {
-    color: #cccccc;
+    color: var(--text-medium);
     font-size: 0.95rem;
 }
 
@@ -661,7 +673,7 @@ a:hover {
 .footer {
     background-color: var(--darker-color);
     padding: var(--spacing-lg) 0;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-top: 1px solid rgba(102, 204, 255, 0.3); /* 浅蓝色边框 */
 }
 
 .footer-content {
@@ -672,7 +684,7 @@ a:hover {
 
 .footer-info {
     text-align: right;
-    color: #888888;
+    color: var(--text-medium);
     font-size: 0.9rem;
 }
 
@@ -765,7 +777,7 @@ a:hover {
 }
 
 ::-webkit-scrollbar-track {
-    background: var(--dark-color);
+    background: var(--light-gray);
 }
 
 ::-webkit-scrollbar-thumb {
